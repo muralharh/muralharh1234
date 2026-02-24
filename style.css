@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+    --cor-principal: black;
+}
+
+body {
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+h1, h2, h5 {
+    color: var(--cor-principal);
+    font-weight: 700;
+}
+
